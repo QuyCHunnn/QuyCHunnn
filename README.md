@@ -1,6 +1,17 @@
-# Hi, I'm Quy.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7C3AED,100:FF2D95&height=210&section=header&text=QUY%20CHUN&fontSize=54&fontColor=00FFF5&animation=fadeIn&fontAlignY=38&desc=BUSINESS%20ANALYST%20%2F%20SOFTWARE%20ENGINEERING%20BACKGROUND&descAlignY=61&descSize=13&descColor=FFFFFF" alt="Quy Chun — Business Analyst with a software engineering background" width="100%" />
+</p>
 
-### Business Analyst with a software engineering background.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1400&color=00FFF5&center=true&vCenter=true&width=620&lines=Ask+better+questions.;Make+business+rules+explicit.;Turn+requirements+into+working+solutions." alt="Ask better questions. Make business rules explicit. Turn requirements into working solutions." />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Business_Analysis-11051F?style=for-the-badge&labelColor=11051F&color=FF2D95" alt="Business Analysis" />
+  <img src="https://img.shields.io/badge/Process_Design-11051F?style=for-the-badge&color=00FFF5" alt="Process Design" />
+  <img src="https://img.shields.io/badge/Systems_Thinking-11051F?style=for-the-badge&color=A855F7" alt="Systems Thinking" />
+</p>
+
 
 I work with people to understand how their business runs, where the process breaks down, and what a system needs to do to help.
 
@@ -23,3 +34,7 @@ I'm interested in growing as a Business Analyst and getting better at asking use
 ---
 
 <sub>Client documents, company code and internal project deliverables remain private.</sub>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7C3AED,100:FF2D95&height=100&section=footer" alt="Neon purple and pink wave footer" width="100%" />
+</p>
