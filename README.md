@@ -79,9 +79,5 @@ Beyond individual projects, I built internal testing environments used by the fu
 </p>
 
 <p align="center">
-  <sub>Client documents, company code and internal project deliverables remain private.</sub>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07152D,55:123568,100:F4C542&height=140&section=footer" alt="Navy and gold wave footer" width="100%" />
 </p>
