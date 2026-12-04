@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07152D,100:163C70&height=200&text=QUY%20CHUN&fontSize=48&fontColor=FFD65A&animation=fadeIn&fontAlignY=42&desc=Business%20Analyst%20%7C%20Software%20Engineering%20Background&descAlignY=66&descSize=16&descColor=E4EAF3" alt="Quy Chun — Business Analyst with a software engineering background" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07152D,100:163C70&height=235&section=header&text=QUY%20CHUN&fontSize=48&fontColor=FFD65A&animation=twinkling&fontAlignY=38&desc=Business%20Analyst%20%7C%20Software%20Engineering%20Background&descAlignY=57&descSize=16&descColor=E4EAF3" alt="Quy Chun — Business Analyst with a software engineering background" width="100%" />
 </p>
 
 <p align="center">
