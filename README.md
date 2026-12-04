@@ -42,17 +42,35 @@ My **software engineering background** helps me discuss feasibility and trade-of
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=F4C542&height=56&text=03%20%20%2F%20%20EXPERIENCE%20IN%20PRACTICE&fontSize=20&fontColor=07152D&fontAlign=50" alt="03 / Experience in practice" width="100%" />
 
-### 🗺️ Business analysis & implementation
+### 🗺️ Requirements & process analysis
 
-Discovery, as-is/to-be analysis, GAP analysis, functional scoping, solution documentation and UAT support — following requirements through implementation and user adoption.
+I conduct discovery discussions, map as-is and to-be processes, and identify gaps between business needs and system capabilities. My work includes clarifying business rules, defining functional scope and documenting proposed solutions for implementation.
+
+I've worked across **sales, CRM, inventory, manufacturing, invoicing and payments**, including workflows where a small difference in a business rule can affect the documents users rely on.
+
+### 🧩 Problem solving & technical collaboration
+
+I translate business needs into functional specifications and discuss implementation options with developers. My software engineering background also allows me to configure systems, build custom functionality and investigate issues across business rules and system behavior.
+
+In one implementation, I traced a persistent tax discrepancy to **different rounding rules in two business documents**. Standardizing the calculation against the agreed document and adjusting the system's rounding method resolved the mismatch and enabled the client to move fully to system-generated documents.
+
+### ✅ UAT, go-live & user support
+
+I support UAT, prepare user guides and help users move from testing into daily operations. My delivery experience includes an implementation for **20+ users**, phased rollout across **five functional modules for 10 users**, and independent post-go-live support.
+
+During one AMC support period, I handled **20 recorded tickets** — 19 usage questions and one configuration request — each closed within 24 hours.
 
 ### 🔗 Integrations & connected workflows
 
-Production integrations for shipping, lead capture and external price synchronization, alongside work on sales, inventory, manufacturing, invoicing and payment processes.
+I delivered integrations for **shipping, automated lead capture and external price synchronization**. All three ran successfully in production and were used by the client throughout implementation.
 
-### 📘 Documentation people use
+This work connects operational needs with technical implementation: understanding where information comes from, how it should enter the system and how users will work with it.
 
-Reusable solution blueprints used as references for client quotations, implementation documentation and end-user guides.
+### 📘 Documentation & reusable solutions
+
+I produce process maps, GAP analyses, solution documentation and end-user guides to support implementation and adoption. I also developed reusable package blueprints defining **target customers, functional scope and tier limitations**, used as references for approximately **4–5 client quotations** after launch.
+
+Beyond individual projects, I built internal testing environments used by the functional team to test modules and prepare configurations before client demonstrations.
 
 <br />
 
